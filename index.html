@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LiftOps — Autonomous yard dispatch</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>
+        <svg
+          viewBox="0 0 36 36"
+          width="37"
+          height="37"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3"
+        >
+          <path d="M3 30V7h30v23M0 30h8m20 0h8M1 2h34M18 7v7m-7 0h14" />
+          <path d="M9 19h18v10H9zM15 19v10m6-10v10" /></svg
+        >LiftOps
+      </h1>
+      <span class="sub">Autonomous yard dispatch</span>
+      <nav>
+        <button id="edit">Manifest</button><button id="audit">Decision log</button
+        ><button id="about">Evidence</button><button id="download">Export ↓</button>
+      </nav>
+    </header>
+    <main>
+      <section id="deck">
+        <div id="viewport">
+          <div id="world"></div>
+          <div class="tools">
+            <span class="pill"><i></i> BAY 06 &nbsp; / &nbsp; SIMULATION</span>
+            <div class="cluster">
+              <button id="cam0">Yard</button><button id="cam1">Front</button
+              ><button id="cam2">Aerial</button><button id="cam3">Dock</button
+              ><button id="night" title="Toggle work lights">Night</button>
+            </div>
+          </div>
+          <div class="hud">
+            <div><small id="phase"></small><strong id="stage"></strong></div>
+            <div class="legend">
+              <span><b></b>Selected</span><span id="altKey"><b></b>Open plan</span
+              ><span id="banKey"><b></b>Closed</span>
+            </div>
+          </div>
+        </div>
+        <div id="history" hidden></div>
+        <div id="console">
+          <div class="controls">
+            <button id="play" class="primary"></button><button id="step">One lift</button
+            ><button id="rate">1×</button
+            ><button id="reset" title="Restart this manifest" aria-label="Restart">↺</button>
+            <div id="progress">
+              <div class="row"><small>CONFIRMED</small><span id="count"></span></div>
+              <div id="track"></div>
+            </div>
+          </div>
+          <div class="row queue"><small>WORK QUEUE</small><span id="confirmed"></span></div>
+          <div id="strip"></div>
+        </div>
+      </section>
+      <aside>
+        <div class="row title">
+          <small><i></i> DECISION ENGINE</small><span id="rev"></span>
+        </div>
+        <div id="decision" aria-live="polite">
+          <h2 id="heading"></h2>
+          <p id="why"></p>
+        </div>
+        <div class="row" id="watchRow">
+          <label for="watch">Next-lift risk</label
+          ><select id="watch"></select>
+        </div>
+        <div id="analysis"></div>
+        <div id="verification"></div>
+        <div id="explain"></div>
+        <div class="divider"></div>
+        <div class="row">
+          <small>LANDING ACCESS</small><button class="link" id="lock">Close all</button>
+        </div>
+        <div id="lanes"></div>
+        <p id="help"></p>
+        <div class="actions">
+          <button id="incident" class="secondary"></button><button id="simulation">Run drill ↗</button>
+        </div>
+      </aside>
+    </main>
+    <footer>
+      <span id="foot"></span
+      ><span>Top access &nbsp; / &nbsp; 4 tiers &nbsp; / &nbsp; Ordered pickups</span>
+    </footer>
+    <dialog>
+      <div class="row">
+        <small id="modalTitle"></small><button id="close" aria-label="Close dialog">×</button>
+      </div>
+      <div id="inside"></div>
+    </dialog>
+    <div id="toast" hidden role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

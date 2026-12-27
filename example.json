@@ -1,0 +1,1058 @@
+{
+  "schema": "liftops/2",
+  "events": [
+    {
+      "id": "evt-1",
+      "revision": 0,
+      "type": "start",
+      "layout": "10 13 6 | 7 2 15 | 14 8 3 | 12 11 4 | 1 16 | 9 5"
+    },
+    {
+      "id": "evt-2",
+      "revision": 1,
+      "type": "watch",
+      "column": 4
+    },
+    {
+      "id": "evt-3",
+      "revision": 2,
+      "type": "confirm",
+      "box": 16,
+      "from": 4,
+      "to": 3
+    },
+    {
+      "id": "evt-4",
+      "revision": 3,
+      "type": "restrict",
+      "columns": [
+        4
+      ]
+    },
+    {
+      "id": "evt-5",
+      "revision": 4,
+      "type": "confirm",
+      "box": 1,
+      "from": 4,
+      "to": -1
+    },
+    {
+      "id": "evt-6",
+      "revision": 5,
+      "type": "confirm",
+      "box": 15,
+      "from": 1,
+      "to": 0
+    },
+    {
+      "id": "evt-7",
+      "revision": 6,
+      "type": "confirm",
+      "box": 2,
+      "from": 1,
+      "to": -1
+    },
+    {
+      "id": "evt-8",
+      "revision": 7,
+      "type": "confirm",
+      "box": 3,
+      "from": 2,
+      "to": -1
+    },
+    {
+      "id": "evt-9",
+      "revision": 8,
+      "type": "confirm",
+      "box": 16,
+      "from": 3,
+      "to": 2
+    },
+    {
+      "id": "evt-10",
+      "revision": 9,
+      "type": "confirm",
+      "box": 4,
+      "from": 3,
+      "to": -1
+    },
+    {
+      "id": "evt-11",
+      "revision": 10,
+      "type": "confirm",
+      "box": 5,
+      "from": 5,
+      "to": -1
+    },
+    {
+      "id": "evt-12",
+      "revision": 11,
+      "type": "confirm",
+      "box": 15,
+      "from": 0,
+      "to": 3
+    },
+    {
+      "id": "evt-13",
+      "revision": 12,
+      "type": "confirm",
+      "box": 6,
+      "from": 0,
+      "to": -1
+    },
+    {
+      "id": "evt-14",
+      "revision": 13,
+      "type": "confirm",
+      "box": 7,
+      "from": 1,
+      "to": -1
+    },
+    {
+      "id": "evt-15",
+      "revision": 14,
+      "type": "confirm",
+      "box": 16,
+      "from": 2,
+      "to": 1
+    },
+    {
+      "id": "evt-16",
+      "revision": 15,
+      "type": "confirm",
+      "box": 8,
+      "from": 2,
+      "to": -1
+    },
+    {
+      "id": "evt-17",
+      "revision": 16,
+      "type": "confirm",
+      "box": 9,
+      "from": 5,
+      "to": -1
+    },
+    {
+      "id": "evt-18",
+      "revision": 17,
+      "type": "confirm",
+      "box": 13,
+      "from": 0,
+      "to": 2
+    },
+    {
+      "id": "evt-19",
+      "revision": 18,
+      "type": "confirm",
+      "box": 10,
+      "from": 0,
+      "to": -1
+    },
+    {
+      "id": "evt-20",
+      "revision": 19,
+      "type": "confirm",
+      "box": 15,
+      "from": 3,
+      "to": 1
+    },
+    {
+      "id": "evt-21",
+      "revision": 20,
+      "type": "confirm",
+      "box": 11,
+      "from": 3,
+      "to": -1
+    },
+    {
+      "id": "evt-22",
+      "revision": 21,
+      "type": "confirm",
+      "box": 12,
+      "from": 3,
+      "to": -1
+    },
+    {
+      "id": "evt-23",
+      "revision": 22,
+      "type": "confirm",
+      "box": 13,
+      "from": 2,
+      "to": -1
+    },
+    {
+      "id": "evt-24",
+      "revision": 23,
+      "type": "confirm",
+      "box": 14,
+      "from": 2,
+      "to": -1
+    },
+    {
+      "id": "evt-25",
+      "revision": 24,
+      "type": "confirm",
+      "box": 15,
+      "from": 1,
+      "to": -1
+    },
+    {
+      "id": "evt-26",
+      "revision": 25,
+      "type": "confirm",
+      "box": 16,
+      "from": 1,
+      "to": -1
+    }
+  ],
+  "trace": [
+    {
+      "revision": 1,
+      "decision": "plan",
+      "confirmed": 0,
+      "closed": [],
+      "watch": null,
+      "move": {
+        "a": 4,
+        "d": 1,
+        "id": 16,
+        "k": 1
+      },
+      "remaining": 20,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 57,
+      "proved": true
+    },
+    {
+      "revision": 2,
+      "decision": "hedge",
+      "confirmed": 0,
+      "closed": [],
+      "watch": 4,
+      "move": {
+        "a": 4,
+        "d": 3,
+        "id": 16,
+        "k": 1
+      },
+      "remaining": 21,
+      "hold": null,
+      "candidates": [
+        {
+          "to": 3,
+          "open": 21,
+          "closed": 23,
+          "nominal": false,
+          "certified": true
+        },
+        {
+          "to": 5,
+          "open": 21,
+          "closed": 23,
+          "nominal": false,
+          "certified": true
+        },
+        {
+          "to": 2,
+          "open": 21,
+          "closed": 24,
+          "nominal": false,
+          "certified": true
+        },
+        {
+          "to": 1,
+          "open": 20,
+          "closed": 24,
+          "nominal": true,
+          "certified": true
+        },
+        {
+          "to": 0,
+          "open": 21,
+          "closed": 23,
+          "nominal": false,
+          "certified": true
+        }
+      ],
+      "rejection": null,
+      "visited": 526,
+      "proved": true
+    },
+    {
+      "revision": 3,
+      "decision": "retain",
+      "confirmed": 1,
+      "closed": [],
+      "watch": null,
+      "move": {
+        "a": 4,
+        "d": -1,
+        "id": 1,
+        "k": 1
+      },
+      "remaining": 20,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 21,
+      "proved": true
+    },
+    {
+      "revision": 4,
+      "decision": "invalidate and replace",
+      "confirmed": 1,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 4,
+        "d": -1,
+        "id": 1,
+        "k": 1
+      },
+      "remaining": 22,
+      "hold": null,
+      "candidates": [],
+      "rejection": {
+        "index": 1,
+        "move": {
+          "a": 1,
+          "d": 4,
+          "id": 15,
+          "k": 2
+        },
+        "reason": "Landing at 1"
+      },
+      "visited": 45,
+      "proved": true
+    },
+    {
+      "revision": 5,
+      "decision": "retain",
+      "confirmed": 2,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 1,
+        "d": 0,
+        "id": 15,
+        "k": 2
+      },
+      "remaining": 21,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 44,
+      "proved": true
+    },
+    {
+      "revision": 6,
+      "decision": "retain",
+      "confirmed": 3,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 1,
+        "d": -1,
+        "id": 2,
+        "k": 2
+      },
+      "remaining": 20,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 26,
+      "proved": true
+    },
+    {
+      "revision": 7,
+      "decision": "retain",
+      "confirmed": 4,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 2,
+        "d": -1,
+        "id": 3,
+        "k": 3
+      },
+      "remaining": 19,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 25,
+      "proved": true
+    },
+    {
+      "revision": 8,
+      "decision": "retain",
+      "confirmed": 5,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 3,
+        "d": 2,
+        "id": 16,
+        "k": 4
+      },
+      "remaining": 18,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 24,
+      "proved": true
+    },
+    {
+      "revision": 9,
+      "decision": "retain",
+      "confirmed": 6,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 3,
+        "d": -1,
+        "id": 4,
+        "k": 4
+      },
+      "remaining": 17,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 18,
+      "proved": true
+    },
+    {
+      "revision": 10,
+      "decision": "retain",
+      "confirmed": 7,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 5,
+        "d": -1,
+        "id": 5,
+        "k": 5
+      },
+      "remaining": 16,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 17,
+      "proved": true
+    },
+    {
+      "revision": 11,
+      "decision": "retain",
+      "confirmed": 8,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 0,
+        "d": 3,
+        "id": 15,
+        "k": 6
+      },
+      "remaining": 15,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 16,
+      "proved": true
+    },
+    {
+      "revision": 12,
+      "decision": "retain",
+      "confirmed": 9,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 0,
+        "d": -1,
+        "id": 6,
+        "k": 6
+      },
+      "remaining": 14,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 15,
+      "proved": true
+    },
+    {
+      "revision": 13,
+      "decision": "retain",
+      "confirmed": 10,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 1,
+        "d": -1,
+        "id": 7,
+        "k": 7
+      },
+      "remaining": 13,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 14,
+      "proved": true
+    },
+    {
+      "revision": 14,
+      "decision": "retain",
+      "confirmed": 11,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 2,
+        "d": 1,
+        "id": 16,
+        "k": 8
+      },
+      "remaining": 12,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 13,
+      "proved": true
+    },
+    {
+      "revision": 15,
+      "decision": "retain",
+      "confirmed": 12,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 2,
+        "d": -1,
+        "id": 8,
+        "k": 8
+      },
+      "remaining": 11,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 12,
+      "proved": true
+    },
+    {
+      "revision": 16,
+      "decision": "retain",
+      "confirmed": 13,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 5,
+        "d": -1,
+        "id": 9,
+        "k": 9
+      },
+      "remaining": 10,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 11,
+      "proved": true
+    },
+    {
+      "revision": 17,
+      "decision": "retain",
+      "confirmed": 14,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 0,
+        "d": 2,
+        "id": 13,
+        "k": 10
+      },
+      "remaining": 9,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 10,
+      "proved": true
+    },
+    {
+      "revision": 18,
+      "decision": "retain",
+      "confirmed": 15,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 0,
+        "d": -1,
+        "id": 10,
+        "k": 10
+      },
+      "remaining": 8,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 9,
+      "proved": true
+    },
+    {
+      "revision": 19,
+      "decision": "retain",
+      "confirmed": 16,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 3,
+        "d": 1,
+        "id": 15,
+        "k": 11
+      },
+      "remaining": 7,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 8,
+      "proved": true
+    },
+    {
+      "revision": 20,
+      "decision": "retain",
+      "confirmed": 17,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 3,
+        "d": -1,
+        "id": 11,
+        "k": 11
+      },
+      "remaining": 6,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 0,
+      "proved": true
+    },
+    {
+      "revision": 21,
+      "decision": "retain",
+      "confirmed": 18,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 3,
+        "d": -1,
+        "id": 12,
+        "k": 12
+      },
+      "remaining": 5,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 0,
+      "proved": true
+    },
+    {
+      "revision": 22,
+      "decision": "retain",
+      "confirmed": 19,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 2,
+        "d": -1,
+        "id": 13,
+        "k": 13
+      },
+      "remaining": 4,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 0,
+      "proved": true
+    },
+    {
+      "revision": 23,
+      "decision": "retain",
+      "confirmed": 20,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 2,
+        "d": -1,
+        "id": 14,
+        "k": 14
+      },
+      "remaining": 3,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 0,
+      "proved": true
+    },
+    {
+      "revision": 24,
+      "decision": "retain",
+      "confirmed": 21,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 1,
+        "d": -1,
+        "id": 15,
+        "k": 15
+      },
+      "remaining": 2,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 0,
+      "proved": true
+    },
+    {
+      "revision": 25,
+      "decision": "retain",
+      "confirmed": 22,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": {
+        "a": 1,
+        "d": -1,
+        "id": 16,
+        "k": 16
+      },
+      "remaining": 1,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 0,
+      "proved": true
+    },
+    {
+      "revision": 26,
+      "decision": "retain",
+      "confirmed": 23,
+      "closed": [
+        4
+      ],
+      "watch": null,
+      "move": null,
+      "remaining": 0,
+      "hold": null,
+      "candidates": [],
+      "rejection": null,
+      "visited": 0,
+      "proved": true
+    }
+  ],
+  "state": {
+    "revision": 26,
+    "initial": [
+      [
+        10,
+        13,
+        6
+      ],
+      [
+        7,
+        2,
+        15
+      ],
+      [
+        14,
+        8,
+        3
+      ],
+      [
+        12,
+        11,
+        4
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        9,
+        5
+      ]
+    ],
+    "done": [
+      {
+        "a": 4,
+        "d": 3,
+        "id": 16,
+        "k": 1,
+        "closed": []
+      },
+      {
+        "a": 4,
+        "d": -1,
+        "id": 1,
+        "k": 1,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 1,
+        "d": 0,
+        "id": 15,
+        "k": 2,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 1,
+        "d": -1,
+        "id": 2,
+        "k": 2,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 2,
+        "d": -1,
+        "id": 3,
+        "k": 3,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 3,
+        "d": 2,
+        "id": 16,
+        "k": 4,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 3,
+        "d": -1,
+        "id": 4,
+        "k": 4,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 5,
+        "d": -1,
+        "id": 5,
+        "k": 5,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 0,
+        "d": 3,
+        "id": 15,
+        "k": 6,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 0,
+        "d": -1,
+        "id": 6,
+        "k": 6,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 1,
+        "d": -1,
+        "id": 7,
+        "k": 7,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 2,
+        "d": 1,
+        "id": 16,
+        "k": 8,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 2,
+        "d": -1,
+        "id": 8,
+        "k": 8,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 5,
+        "d": -1,
+        "id": 9,
+        "k": 9,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 0,
+        "d": 2,
+        "id": 13,
+        "k": 10,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 0,
+        "d": -1,
+        "id": 10,
+        "k": 10,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 3,
+        "d": 1,
+        "id": 15,
+        "k": 11,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 3,
+        "d": -1,
+        "id": 11,
+        "k": 11,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 3,
+        "d": -1,
+        "id": 12,
+        "k": 12,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 2,
+        "d": -1,
+        "id": 13,
+        "k": 13,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 2,
+        "d": -1,
+        "id": 14,
+        "k": 14,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 1,
+        "d": -1,
+        "id": 15,
+        "k": 15,
+        "closed": [
+          4
+        ]
+      },
+      {
+        "a": 1,
+        "d": -1,
+        "id": 16,
+        "k": 16,
+        "closed": [
+          4
+        ]
+      }
+    ],
+    "current": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "closed": [
+      4
+    ],
+    "watch": null,
+    "plan": [],
+    "decision": "retain",
+    "hold": null,
+    "metrics": {
+      "lifts": 0,
+      "dispatches": 0,
+      "relocations": 0
+    },
+    "proved": true,
+    "visited": 0,
+    "baseline": 0,
+    "nominal": 0,
+    "nominalMove": null,
+    "candidates": [],
+    "rejection": null
+  }
+}
